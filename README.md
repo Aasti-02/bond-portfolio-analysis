@@ -273,8 +273,6 @@ A key learning from this project was the importance of evaluating the timing of 
 
 **Aasti Priya**
 
-BBA – Financial Services | Woxsen University
-
 Financial Research • Fixed Income • Investment Analysis • Financial Modelling
 
 ---
